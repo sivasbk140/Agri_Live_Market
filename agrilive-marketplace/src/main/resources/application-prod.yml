@@ -1,0 +1,25 @@
+spring:
+  jpa:
+    show-sql: false
+
+  data:
+    redis:
+      ssl:
+        enabled: true
+
+server:
+  ssl:
+    enabled: ${SSL_ENABLED:false}
+    key-store: ${SSL_KEYSTORE:}
+    key-store-password: ${SSL_KEYSTORE_PASSWORD:}
+
+logging:
+  level:
+    com.agrilive: WARN
+    root: ERROR
+  file:
+    name: /var/log/agrilive/application.log
+  logback:
+    rollingpolicy:
+      max-file-size: 100MB
+      max-history: 30

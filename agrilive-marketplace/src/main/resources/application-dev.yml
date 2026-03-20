@@ -1,0 +1,16 @@
+spring:
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  mail:
+    host: localhost
+    port: 1025   # MailHog or Mailtrap SMTP
+
+logging:
+  level:
+    com.agrilive: DEBUG
+    org.springframework.web: DEBUG
+    org.hibernate.SQL: DEBUG
